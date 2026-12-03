@@ -10,7 +10,7 @@ Hamiltonian, and calculates local-sector coupling norms and time-dependent
 populations. The calculations use Clojure and a local Wolfram Engine through
 Wolframite [wolframite](https://github.com/scicloj/wolframite). Python is used to launch the calculation and optionally draw plots.
 
-Detailed mathematical documentation is forthcoming along with orbital rendering and the interactive visualization.
+Detailed mathematical documentation is forthcoming along with orbital rendering and visualization.
 
 ## Installation
 
