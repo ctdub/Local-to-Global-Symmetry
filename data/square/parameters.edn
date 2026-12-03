@@ -1,0 +1,1 @@
+{:local-group "C2v", :energy-scale 1.7885986924730473, :final-site 1, :t0 0, :initial-coefficients [[-1.5 0] [1 0]], :lmax 2, :steps 200, :initial-site 0, :tf 12, :seed 1728, :initial-irrep "Bg", :site-displacement 30, :local-labels ["Ag" "Au" "Bg" "Bu"], :hamiltonian {:diag-min 0.5, :diag-max 2.0, :coupling-min 0.5, :coupling-max 1.0}}

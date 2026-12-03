@@ -1,0 +1,1 @@
+[{:site-indx 0, :frame [[[0 0 0] 1] [0 0 0]], :sym-group "C2v", :label :a} {:site-indx 1, :frame [[[0 (* 1/2 Pi) 0] 1] [0 0 30]], :sym-group "C2v", :label :a} {:site-indx 2, :frame [[[0 Pi 0] 1] [30 0 30]], :sym-group "C2v", :label :a} {:site-indx 3, :frame [[[Pi (* 1/2 Pi) Pi] 1] [30 0 0]], :sym-group "C2v", :label :a}]

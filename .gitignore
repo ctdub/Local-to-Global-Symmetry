@@ -1,0 +1,8 @@
+.cpcache/
+.lsp/
+.clj-kondo/.cache/
+__pycache__/
+.venv/
+.DS_Store
+*~
+\#*\#
